@@ -413,6 +413,16 @@
     .reveal{transition:none;opacity:1;transform:none}
     html{scroll-behavior:auto}
   }
+
+  /* UDIN global: no blue tap/focus/selection overlay anywhere */
+  *{-webkit-tap-highlight-color:transparent}
+  a,button,[role="button"],input,select,textarea,label,summary,img{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+  a,button,[role="button"],label,summary,img{-webkit-user-select:none;user-select:none}
+  a,button,[role="button"],label,summary{touch-action:manipulation}
+  ::selection{background:transparent}
+  input::selection,textarea::selection{background:var(--gold-soft,#c9a24b);color:#222}
+  a:focus,button:focus,[role="button"]:focus,input:focus,select:focus,textarea:focus,summary:focus{outline:none}
+  a:focus-visible,button:focus-visible,[role="button"]:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold-soft,#c9a24b);outline-offset:2px}
 </style>
 </head>
 <body class="locked">
